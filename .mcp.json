@@ -10,6 +10,13 @@
         "--executable-path",
         "/opt/pw-browsers/chromium"
       ]
+    },
+    "context7": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@upstash/context7-mcp"
+      ]
     }
   }
 }
